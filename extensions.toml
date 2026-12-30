@@ -525,6 +525,10 @@ version = "0.1.0"
 submodule = "extensions/biome"
 version = "0.3.2"
 
+[birchseek-seo-lsp]
+submodule = "extensions/birchseek-seo-lsp"
+version = "0.1.0"
+
 [birds-of-paradise-theme]
 submodule = "extensions/birds-of-paradise-theme"
 version = "0.1.0"
